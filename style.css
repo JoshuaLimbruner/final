@@ -1,0 +1,38 @@
+#pop{
+    display:none;
+    height:100%;
+    width:100%;
+    top:0;
+    left:0;
+    position: fixed;
+    inset: 0; /* Shorthand for top: 0; right: 0; bottom: 0; left: 0; */
+    background: rgba(0, 0, 0, 0.5);
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+#pop #view{
+    border:4px solid black;
+    overflow-wrap: break-word;
+    border-radius: 5px;
+    box-sizing: border-box;
+    padding: 5px;
+    margin-bottom: 8px;
+    display:flex;
+    flex-direction: column;
+    justify-content: space-around;
+    background-color: rgba(255, 255, 255, 1);
+}
+
+#pop #view #p{
+    margin:1px;
+}
+
+#wrapper div{
+    border:4px solid black;
+    border-radius: 5px;
+    box-sizing: border-box;
+    padding: 5px;
+    margin-bottom: 8px;
+}
